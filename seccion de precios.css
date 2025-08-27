@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.precios {
+  display: flex;          /* use flexbox */
+  gap: 16px;              /* Espacio entre tarjetas */
+  justify-content: center; /* Centra horizontalmente el conjunto */
+  padding: 20px;;
+}
+
+.tarjetas {
+  flex: 1;                /* Cada tarjeta ocupa igual espacio */
+  border: 10px solid #812626; /* Borde rojo */
+  padding: 16px; /* Espacio interno */
+  box-sizing: border-box; /* Incluye el padding y borde en el tamaño total */
+  text-align: center; /* Centra el texto */
+  min-width: 200px;       /* Ancho mínimo  */
+}

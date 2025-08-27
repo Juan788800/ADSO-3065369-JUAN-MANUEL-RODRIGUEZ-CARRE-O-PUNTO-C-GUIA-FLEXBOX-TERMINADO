@@ -1,49 +1,49 @@
-*{
+/* Quita márgenes y rellenos por defecto en todos los elementos */
+* {
     margin: 0;
     padding: 0;
 }
 
 .footer {
-  display: flex;
-  justify-content: space-between; /* Distribuye columnas uniformemente */
-  align-items: flex-start;
-  padding: 2rem 1rem;
-  background: #222;
-  color: #fff;
-  gap: 2rem;
-
+  display: flex;  /* usamos flexbox */
+  justify-content: space-evenly; /* Coloca columnas con espacios iguales */
+  align-items: flex-start; /* Alinea columnas arriba */
+  padding: 2rem 1rem; /* Espacio interno arriba/abajo y lados */
+  background: #222; /* Fondo oscuro */
+  color: #fff; /* Texto blanco */
+  gap: 2rem; /* Espacio entre columnas */
 }
 
 .footer__columna {
-  flex: 1;                 /* Las 3 columnas ocupan el mismo espacio */
-  padding: 0 1rem;
+  flex: 1; /* Cada columna ocupa igual espacio */
+  padding: 0 1rem; /* Espacio a los lados dentro de la columna */
 }
 
 .footer__titulo {
-  font-size: 1.2rem;
-  margin-bottom: 1rem;
+  font-size: 1.2rem; /* tamañom del titulo  */
+  margin-bottom: 1rem; /* Espacio debajo del título */
 }
 
 .footer__lista {
-  list-style: none;
-  padding: 0;
-  margin: 0;
+  list-style: none; /* Sin viñetas */
+  padding: 0; 
+  margin: 0; 
 }
 
 .footer__item {
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.5rem; /* Espacio entre elementos de lista */
 }
 
 .footer__item a {
-  color: #4b7bec;
-  text-decoration: none;
+  color: #4b7bec; /* Color azul en enlaces */
+  text-decoration: none; /* Sin subrayado */
 }
 
 .footer__item a:hover {
-  text-decoration: underline;
+  text-decoration: underline; /* Subrayado al pasar el cursor */
 }
 
 .footer__texto {
-  font-size: 1rem;
-  line-height: 1.5;
+  font-size: 1rem; /* Texto normal legible */
+  line-height: 1.5; /* Altura de línea  */
 }

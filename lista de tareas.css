@@ -24,6 +24,6 @@
   width: 100%;                             /* Ocupar todo el ancho del contenedor */
   max-width: 350px;                        /* Máximo ancho por ítem */
   text-align: center;                      /* Texto centrado */
-  font-size: 1.1rem;                       /* Tamaño de fuente más grande para leer bien */
-  box-shadow: 0 2px 8px rgba
+  font-size: 1.1rem;                       /* Tamaño de fuente  */
+  box-shadow: 0 2px 8px rgba(rgb(0, 0, 0));/* Sombra  */
 }

@@ -1,0 +1,33 @@
+/* Quita márgenes y rellenos por defecto en todos los elementos */
+*´{
+    margin: 0;
+    padding: 0;
+}
+
+
+.sidebar {
+  display: flex;                   /* usamos flexbox*/
+  flex-direction: column;          /* Coloca los ítems en columna (verticalmente) */
+  height: 100vh;                   /* Sidebar ocupa toda la altura visible de la ventana */
+  justify-content: space-between; /* Distribuye ítems con espacio igual entre ellos verticalmente */
+  align-items: center;             /* Centra los ítems horizontalmente dentro del sidebar */
+  padding: 20px;                   /* Espacio interno alrededor de los ítems */
+  background-color: #f0f0f0;      /* Color de fondo del sidebar */
+  width: 200px;                   /* Ancho fijo para el sidebar */
+  box-sizing: border-box;          /* Incluye padding  */
+}
+
+.item {
+  text-decoration: none;           /* Quita subrayado predeterminado en enlaces */
+  color: #333;                    /* Color del texto */
+  padding: 12px 20px;             /* Espacio interno vertical y horizontal para clic cómodo */
+  width: 100%;                   /* Hace que el ítem ocupe todo el ancho del sidebar */
+  text-align: center;             /* Centra el texto dentro de cada ítem */
+  border-radius: 8px;             /* Bordes redondeados  */
+  transition: background-color 0.3s; /* Efecto de transición  */
+}
+
+.item:hover {
+  background-color: #ffffff;          /* Cambia el fondo al pasar el mouse  */
+  transition: 0.5s;   /* Duración de la transición */
+}

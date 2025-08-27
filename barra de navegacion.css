@@ -4,10 +4,10 @@
 }
 
 .nav{
-    display:flex;
-    justify-content: space-between;
-    background-color: blueviolet;
-    padding: 1rem;
+  display:flex;
+  justify-content: space-between;
+  background-color: blueviolet;
+  padding: 1rem;
 }
 
 .nav__logo{

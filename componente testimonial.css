@@ -1,42 +1,48 @@
-*{
-    margin: 0;
-    padding: 0;
+/* Quita márgen y espacio interno de todo */
+* {
+  margin: 0;      /* Quita margen exterior */
+  padding: 0;     /* Quita espacio interno */
 }
 
+/* Caja del testimonio  */
 .testimonial {
-  display: flex;
-  align-items: center;
-  gap: 1.5rem;
-  max-width: 500px;
-  background: #f8f8f8;
-  padding: 1rem;
-  border-radius: 12px;
-  box-shadow: 0 5px 10px rgba(0,0,0,0.06);
-  margin: 2rem auto;
+  display: flex;                   /* use flexbox */
+  align-items: center;             /* Centra verticalmente los hijos */
+  gap: 1.5rem;                     /* Espacio entre avatar y texto */
+  max-width: 500px;                /* Ancho máximo de la caja */
+  background: #f8f8f8;             /* Color de fondo  */
+  padding: 1rem;                   /* Espacio interno alrededor */
+  border-radius: 12px;             /* Bordes redondeados */
+  box-shadow: 0 5px 10px rgba(0,0,0,0.06); /* Sombra  */
+  margin: 2rem auto;               /* Centra horizontal y espacio arriba/abajo */
 }
 
+/* Foto de avatar */
 .testimonial__avatar img {
-  width: 64px;
-  height: 64px;
-  border-radius: 80%;
-  object-fit: cover;
-  border: 2px solid #000000;
+  width: 64px;                     /* Ancho fijo */
+  height: 64px;                    /* Alto fijo */
+  border-radius: 80%;              /* Forma circular */
+  object-fit: cover;               /* Rellena sin deformar */
+  border: 2px solid #000000;       /* Borde negro delgado */
 }
 
+/* Contenido textual  */
 .testimonial__contenido {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
+  display: flex;                   /* Use flexbox */
+  flex-direction: column;          /* Apila en columna */
+  gap: 0.5rem;                     /* Espacio entre texto y autor */
 }
 
+/* El texto del testimonio */
 .testimonial__texto {
-  font-size: 1rem;
-  color: #333;
-  font-style: initial;
+  font-size: 1rem;                 /* Tamaño de fuente  */
+  color: #333;                     /* Gris oscuro */
+  font-style: initial;             /* Sin estilo especial */
 }
 
+/* Nombre del autor */
 .testimonial__autor {
-  font-weight: bold;
-  color: #4b7bec;
-  font-size: 0.95rem;
+  font-weight: bold;               /* En negrita */
+  color: #4b7bec;                  /* Azul  */
+  font-size: 0.95rem;              /* tamaño del texto*/
 }
